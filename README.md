@@ -4,7 +4,7 @@ A decoder-only transformer written in plain PyTorch (no HuggingFace model code),
 trained on Tiny Shakespeare, served through a streaming FastAPI endpoint, and
 packaged with Docker.
 
-**Live demo:** [MY RENDER URL]/docs  (free tier: the first request after idle takes about a minute to wake up)
+**Live demo:** https://mygpt-lju5.onrender.com/docs  (free tier: the first request after idle takes about a minute to wake up)
 
 ## What's inside
 | Part | Implementation |
