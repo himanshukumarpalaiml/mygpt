@@ -1,0 +1,5 @@
+input.txt
+__pycache__/
+.ipynb_checkpoints/
+ckpt_smoke.pt
+ckpt_int8.pt

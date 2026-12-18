@@ -1,0 +1,8 @@
+[
+  "test_api.py::test_generate_length",
+  "test_api.py::test_greedy_is_deterministic",
+  "test_api.py::test_health",
+  "test_api.py::test_rejects_huge_request",
+  "test_api.py::test_rejects_unknown_characters",
+  "test_api.py::test_stream_length"
+]

@@ -1,0 +1,7 @@
+__pycache__
+.git
+*.ipynb
+input.txt
+ckpt_smoke.pt
+ckpt_int8.pt
+tests
