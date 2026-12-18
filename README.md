@@ -18,7 +18,7 @@ packaged with Docker.
 | Serving | FastAPI with `/generate` and `/stream`, input validation, tests |
 
 ## Results
-- Best validation loss: ** 1.539 ** at step 250 
+- Best validation loss: ** 1.539 ** at step 96
 - CPU generation speed with the KV cache: 29 token per second
 - Sample output (temperature 0.8):
 
